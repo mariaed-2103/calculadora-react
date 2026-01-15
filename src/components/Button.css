@@ -1,0 +1,44 @@
+:root {
+    --bg-button: #f0f0f0;
+    --border-button: solid 1px #888;
+}
+
+.button {
+    font-size: 1.3em;
+    background-color: var(--bg-button);
+    border: none;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.button:hover {
+    filter: brightness(0.95);
+}
+
+.button:active {
+    transform: scale(0.97);
+    background-color: #dcdcdc;
+}
+
+.button.double {
+    grid-column: span 2;
+}
+
+.button.triple {
+    grid-column: span 3;
+}
+
+.button.operation {
+    background: linear-gradient(135deg, #75BAFF, #4A90E2);
+    color: white;
+    font-weight: 600;
+}
+
+.button.operation:active {
+    background: linear-gradient(135deg, #1E5ABC, #163f85);
+}

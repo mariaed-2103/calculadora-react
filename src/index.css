@@ -1,14 +1,31 @@
+@font-face {
+  font-family: 'Montserrat';
+  src: url('./fonts/Montserrat-Regular.ttf');
+}
+
+* {
+  font-family: 'Montserrat', sans-serif;
+}
+
 body {
-    font-family: "Poppins", sans-serif;
-    background-color: #222;
-    color : #eee;
-    text-align: center;
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+
+  color: #1E5ABC;
+  background: radial-gradient(circle at top, #FEF3B3, #f7e58a);
 }
 
-h1, h2, h3 {
-    font-weight: 200;
+.calculator-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
 }
 
-h2, h3 {
-    margin: 0;
-};
+.title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #1E5ABC;
+}
