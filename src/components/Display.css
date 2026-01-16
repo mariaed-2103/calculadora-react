@@ -1,14 +1,44 @@
 .display {
-    grid-column: span 4;
-    background: linear-gradient(135deg, #FEBD19, #f7a800);
-    
-    display: flex;
-    justify-content: flex-end;
-    align-items: flex-end;
+  grid-column: span 4;
+  background: linear-gradient(135deg, #febd19, #f7a800);
 
-    padding: 20px;
-    font-size: 2.4rem;
-    font-weight: 600;
+  display: flex;
+  justify-content: flex-end;
+  /* centralizar verticalmente */
+  align-items: center;
 
-    color: #1E5ABC;
+  padding: 20px;
+  /* aumentar tamanho base da fonte */
+  font-size: 3rem;
+  font-weight: 600;
+  color: #1e5abc;
+
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* classes para tamanhos de fonte dinâmicos */
+.display.size-lg {
+  font-size: 3rem;
+}
+
+.display.size-md {
+  font-size: 2.5rem;
+}
+
+.display.size-sm {
+  font-size: 2rem;
+}
+
+.display.size-xs {
+  font-size: 1.7rem;
+}
+
+.display.size-xxs {
+  font-size: 1.4rem;
+}
+
+.display.size-min {
+  font-size: 1.2rem;
 }
